@@ -15,7 +15,7 @@ Disclaimer: This is an interactive frontend demo prototype built strictly for po
 Live Demo & Quick Try
 
 Replace # below with your deployed .pages.dev URL after publishing.
-Live Preview: https://your-project-name.pages.dev
+Live Preview: https://shamsbank.shamssre2118.workers.dev
 
 Flow
 
